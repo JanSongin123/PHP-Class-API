@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <title>timetable</title>
+</head>
+
+<body>
+    <table id="classTable" class="table-responsive"></table><br><br>
+
+    <button id="create" class="btn btn-primary">Create class</button>
+    <button id="edit" class="btn btn-primary" hidden>Edit class</button>
+    <button id="delete" class="btn btn-primary" hidden>Delete class</button>
+
+
+    <div id="details" class="col-sm-6 col-xs-12" hidden>
+        <label>Class Name:</label>
+        <input type="text" id="className" name="name" disabled /><br>
+        <label>Professor:</label>
+        <input type="text" id="classProfessor" name="name" disabled /><br>
+        <label>Room:</label>
+        <input type="text" id="classRoom" name="name" disabled /><br>
+        <label>Start Time:</label>
+        <input type="text" id="classStart" name="name" disabled /><br>
+        <label>End Time:</label>
+        <input type="text" id="classEnd" name="name" disabled /><br>
+        <label>Day:</label>
+        <input type="text" id="classDay" name="name" disabled /><br>
+        <label>Type:</label>
+        <input type="text" id="classType" name="name" disabled /><br>
+        <label>Description:</label>
+        <textarea id="description" name="description" disabled></textarea><br>
+    </div><br>
+
+    <div id="createDiv" class="col-sm-6 col-xs-12" hidden>
+        <h3>Create</h3>
+        <label>Class Name:</label>
+        <input type="text" id="createName" name="name" /><br>
+        <label>Professor:</label>
+        <input type="text" id="createProfessor" name="name" /><br>
+        <label>Room:</label>
+        <input type="text" id="createRoom" name="name" /><br>
+        <label>Start Time:</label>
+        <input type="text" id="createStart" name="name" /><br>
+        <label>End Time:</label>
+        <input type="text" id="createEnd" name="name" /><br>
+        <label>Day as number 0-6:</label>
+        <input type="text" id="createDay" name="name" /><br>
+        <label>Type:</label>
+        <input type="text" id="createType" name="name" /><br>
+        <label>Description:</label>
+        <textarea id="createDescription" name="description"></textarea><br>
+        <button id="createButton" class="btn btn-primary">Create new</button>
+    </div>
+
+    <div id="editDiv" class="col-sm-6 col-xs-12" hidden>
+        <h3>Edit</h3>
+        <label>Class Name:</label>
+        <input type="text" id="editName" name="name" /><br>
+        <label>Professor:</label>
+        <input type="text" id="editProfessor" name="name" /><br>
+        <label>Room:</label>
+        <input type="text" id="editRoom" name="name" /><br>
+        <label>Start Time:</label>
+        <input type="text" id="editStart" name="name" /><br>
+        <label>End Time:</label>
+        <input type="text" id="editEnd" name="name" /><br>
+        <label>Day as number 0-6:</label>
+        <input type="text" id="editDay" name="name" /><br>
+        <label>Type:</label>
+        <input type="text" id="editType" name="name" /><br>
+        <label>Description:</label>
+        <textarea id="editDescription" name="description"></textarea><br>
+        <button id="editButton" class="btn btn-primary">Edit Selected</button>
+    </div>
+</body>
+
+</html>

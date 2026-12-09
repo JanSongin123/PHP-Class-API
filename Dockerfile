@@ -11,7 +11,6 @@ RUN composer install \
     --prefer-dist \
     --optimize-autoloader
 
-
 # Stage 2 - PHP + Apache runtime
 FROM php:8.5.12-apache
 
@@ -23,5 +22,10 @@ WORKDIR /var/www/html
 
 COPY api/ /var/www/html/api/
 COPY --from=dependencies /app/vendor/ /var/www/html/vendor/
+
+# PART 2 - ADD THESE LINES to serve the browser client:
+COPY index.html /var/www/html/index.html
+COPY css/ /var/www/html/css/
+COPY js/ /var/www/html/js/
 
 EXPOSE 80
